@@ -1,11 +1,10 @@
 {
-  "name": "penrose-mcp",
+  "name": "@iflow-mcp/bmorphism-penrose-mcp",
   "version": "0.1.0",
   "description": "An MCP server for Penrose",
-  "private": true,
   "type": "module",
   "bin": {
-    "penrose-mcp": "./build/index.js"
+    "iflow-mcp-bmorphism-penrose-mcp": "./build/index.js"
   },
   "files": [
     "build"
